@@ -1,5 +1,13 @@
 /**
  * @brief Riemann Solver program based on Toro
+ * Eleuterio F. Toro 
+ * Riemann Solvers and Numerical Methods for Fluid Dynamics
+ * A Practical Introduction 
+ * Third Edition
+ * 2009
+ * Springer-Verlag Berlin Heidelberg
+ * doi: 10.1007/978-3-540-49834-6
+ * ISBN 978-3-540-25202-3
  */
 
 #pragma once
