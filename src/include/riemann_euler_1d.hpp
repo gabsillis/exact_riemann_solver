@@ -13,7 +13,7 @@
 #pragma once
 #include <cmath>
 
-namespace riemann {
+namespace riemann::euler {
 
     using real_t = double;
 

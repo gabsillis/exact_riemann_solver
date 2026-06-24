@@ -17,7 +17,7 @@ static option long_options[] = {
     {0, 0, 0, 0}
 };
 
-using namespace riemann;
+using namespace riemann::euler;
 
 enum class OUTPUT_ORDERING{
     // output the state for each point 

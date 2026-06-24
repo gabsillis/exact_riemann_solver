@@ -1,7 +1,7 @@
 #include <tuple>
 #include "riemann_euler_1d.hpp"
 
-namespace riemann {
+namespace riemann::euler {
 
     [[nodiscard]]
     auto guess_p_star(state uL, state uR, EoS eos) noexcept 
